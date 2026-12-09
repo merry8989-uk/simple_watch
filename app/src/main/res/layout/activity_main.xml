@@ -9,7 +9,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="24dp">
+        android:padding="22dp">
 
         <TextView
             android:layout_width="wrap_content"
@@ -20,40 +20,228 @@
             android:textColor="#7C879B"
             android:textSize="11sp" />
 
-        <TextView
-            android:id="@+id/preview_clock"
-            android:layout_width="wrap_content"
+        <!-- live preview -->
+        <FrameLayout
+            android:id="@+id/preview_card"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="18dp"
-            android:fontFamily="monospace"
-            android:includeFontPadding="false"
-            android:text="00:00:00"
-            android:textColor="#FFFFFF"
-            android:textSize="56sp"
-            android:textStyle="bold" />
+            android:layout_marginTop="16dp"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/preview_label_row"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="7dp"
+                        android:layout_height="7dp"
+                        android:src="@drawable/dot"
+                        android:contentDescription="@null" />
+
+                    <TextView
+                        android:id="@+id/preview_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="7dp"
+                        android:letterSpacing="0.18"
+                        android:text="@string/widget_label"
+                        android:textColor="#7C879B"
+                        android:textSize="10sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/preview_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:text="00:00:00"
+                    android:textColor="#FFFFFF"
+                    android:textSize="46sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/preview_date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/widget_date_placeholder"
+                    android:textColor="#9AA4B8"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- transparency -->
+        <TextView
+            style="@style/SectionLabel"
+            android:text="@string/sec_background" />
+
+        <SeekBar
+            android:id="@+id/sb_transparency"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:max="10"
+            android:progress="0" />
 
         <TextView
-            android:id="@+id/preview_date"
-            android:layout_width="wrap_content"
+            android:id="@+id/tv_transparency"
+            style="@style/ValueLabel"
+            android:text="@string/transparency_zero" />
+
+        <!-- colour -->
+        <TextView
+            style="@style/SectionLabel"
+            android:text="@string/sec_color" />
+
+        <LinearLayout
+            android:id="@+id/swatch_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/sw_0"
+                style="@style/Swatch"
+                android:src="@drawable/sw_0" />
+            <ImageView
+                android:id="@+id/sw_1"
+                style="@style/Swatch"
+                android:src="@drawable/sw_1" />
+            <ImageView
+                android:id="@+id/sw_2"
+                style="@style/Swatch"
+                android:src="@drawable/sw_2" />
+            <ImageView
+                android:id="@+id/sw_3"
+                style="@style/Swatch"
+                android:src="@drawable/sw_3" />
+            <ImageView
+                android:id="@+id/sw_4"
+                style="@style/Swatch"
+                android:src="@drawable/sw_4" />
+            <ImageView
+                android:id="@+id/sw_5"
+                style="@style/Swatch"
+                android:src="@drawable/sw_5" />
+            <ImageView
+                android:id="@+id/sw_6"
+                style="@style/Swatch"
+                android:src="@drawable/sw_6" />
+            <ImageView
+                android:id="@+id/sw_7"
+                style="@style/Swatch"
+                android:src="@drawable/sw_7" />
+        </LinearLayout>
+
+        <!-- size -->
+        <TextView
+            style="@style/SectionLabel"
+            android:text="@string/sec_size" />
+
+        <SeekBar
+            android:id="@+id/sb_size"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:max="48"
+            android:progress="22" />
+
+        <TextView
+            android:id="@+id/tv_size"
+            style="@style/ValueLabel"
+            android:text="46 sp" />
+
+        <!-- font -->
+        <TextView
+            style="@style/SectionLabel"
+            android:text="@string/sec_font" />
+
+        <RadioGroup
+            android:id="@+id/rg_font"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            android:text="@string/widget_date_placeholder"
-            android:textColor="#9AA4B8"
-            android:textSize="15sp" />
+            android:orientation="horizontal">
 
-        <View
-            android:layout_width="match_parent"
-            android:layout_height="1dp"
-            android:layout_marginTop="28dp"
-            android:background="#1E2532" />
+            <RadioButton
+                android:id="@+id/rb_mono"
+                style="@style/Choice"
+                android:checked="true"
+                android:text="@string/font_mono" />
 
+            <RadioButton
+                android:id="@+id/rb_sans"
+                style="@style/Choice"
+                android:text="@string/font_sans" />
+        </RadioGroup>
+
+        <!-- format -->
         <TextView
+            style="@style/SectionLabel"
+            android:text="@string/sec_format" />
+
+        <RadioGroup
+            android:id="@+id/rg_format"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:lineSpacingExtra="4dp"
-            android:text="@string/how_to"
-            android:textColor="#C3CBD9"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rb_24"
+                style="@style/Choice"
+                android:checked="true"
+                android:text="@string/format_24" />
+
+            <RadioButton
+                android:id="@+id/rb_12"
+                style="@style/Choice"
+                android:text="@string/format_12" />
+        </RadioGroup>
+
+        <CheckBox
+            android:id="@+id/cb_seconds"
+            style="@style/Choice"
+            android:layout_width="match_parent"
+            android:layout_marginTop="8dp"
+            android:checked="true"
+            android:text="@string/show_seconds" />
+
+        <CheckBox
+            android:id="@+id/cb_date"
+            style="@style/Choice"
+            android:layout_width="match_parent"
+            android:checked="true"
+            android:text="@string/show_date" />
+
+        <!-- label -->
+        <TextView
+            style="@style/SectionLabel"
+            android:text="@string/sec_label" />
+
+        <EditText
+            android:id="@+id/et_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="#1A1F29"
+            android:hint="@string/label_hint"
+            android:inputType="textCapCharacters"
+            android:maxLength="18"
+            android:padding="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#5E6878"
             android:textSize="15sp" />
 
         <Button
@@ -70,9 +258,11 @@
             android:textSize="16sp" />
 
         <TextView
+            android:id="@+id/footer"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
+            android:layout_marginTop="18dp"
+            android:lineSpacingExtra="3dp"
             android:text="@string/footer"
             android:textColor="#5E6878"
             android:textSize="11sp" />

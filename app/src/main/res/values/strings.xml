@@ -3,11 +3,29 @@
     <string name="app_name">Simple Watch</string>
     <string name="app_name_upper">SIMPLE WATCH</string>
     <string name="widget_name">Simple Watch</string>
-    <string name="widget_desc">Ghadi ka widget — samay seconds ke saath</string>
+    <string name="widget_desc">Ghadi ka widget — samay seconds ke saath, poora customisable</string>
     <string name="widget_label">SIMPLE WATCH</string>
     <string name="widget_date_placeholder">—</string>
-    <string name="how_to">Widget lagane ke 2 tareeke:\n\n1. Neeche wala button dabao — "Add" confirm karo.\n2. Ya home screen par khaali jagah dabaye rakho → Widgets → Simple Watch → widget ko kheench kar rakho.\n\nSamay 24-hour format me HH:MM:SS dikhta hai aur seconds apne aap chalte rehte hain — koi battery-heavy service nahi, koi permission nahi.\n\nWidget par tap karne se yeh screen khulti hai.</string>
+
+    <string name="sec_background">Background parda</string>
+    <string name="sec_color">Text ka color</string>
+    <string name="sec_size">Text ka size</string>
+    <string name="sec_font">Font</string>
+    <string name="sec_format">Time ka format</string>
+    <string name="sec_label">Label text (khaali chhodo to hat jaayega)</string>
+
+    <string name="transparency_zero">0% — poora transparent</string>
+    <string name="transparency_full">100% — solid card</string>
+
+    <string name="font_mono">Monospace</string>
+    <string name="font_sans">Sans</string>
+    <string name="format_24">24-hour</string>
+    <string name="format_12">12-hour</string>
+    <string name="show_seconds">Seconds dikhao</string>
+    <string name="show_date">Date dikhao</string>
+    <string name="label_hint">SIMPLE WATCH</string>
+
     <string name="pin_button">Widget home screen par lagao</string>
     <string name="pin_unsupported">Aapka launcher seedha add nahi kar sakta — home screen par khaali jagah dabaye rakho → Widgets → Simple Watch.</string>
-    <string name="footer">Simple Watch v1.0 · build 09-12-2026 09:09</string>
+    <string name="footer">Simple Watch v1.1 · build 09-12-2026 11:54\n\nBadlav turant widget par lag jaate hain. Widget par tap karne se yeh screen khulti hai.</string>
 </resources>
