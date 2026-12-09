@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Simple Watch</string>
+    <string name="app_name_upper">SIMPLE WATCH</string>
+    <string name="widget_name">Simple Watch</string>
+    <string name="widget_desc">Ghadi ka widget — samay seconds ke saath</string>
+    <string name="widget_label">SIMPLE WATCH</string>
+    <string name="widget_date_placeholder">—</string>
+    <string name="how_to">Widget lagane ke 2 tareeke:\n\n1. Neeche wala button dabao — "Add" confirm karo.\n2. Ya home screen par khaali jagah dabaye rakho → Widgets → Simple Watch → widget ko kheench kar rakho.\n\nSamay 24-hour format me HH:MM:SS dikhta hai aur seconds apne aap chalte rehte hain — koi battery-heavy service nahi, koi permission nahi.\n\nWidget par tap karne se yeh screen khulti hai.</string>
+    <string name="pin_button">Widget home screen par lagao</string>
+    <string name="pin_unsupported">Aapka launcher seedha add nahi kar sakta — home screen par khaali jagah dabaye rakho → Widgets → Simple Watch.</string>
+    <string name="footer">Simple Watch v1.0 · build 09-12-2026 09:09</string>
+</resources>

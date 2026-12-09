@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.simplewatch.widget'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.simplewatch.widget'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    signingConfigs {
+        release {
+            storeFile file('keystore/simplewatch.jks')
+            storePassword 'simplewatch123'
+            keyAlias 'simplewatch'
+            keyPassword 'simplewatch123'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

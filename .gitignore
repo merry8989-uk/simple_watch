@@ -1,0 +1,18 @@
+# build output
+build/
+app/build/
+.gradle/
+*.apk
+*.aab
+*.ap_
+hs_err_pid*.log
+core.*
+
+# local machine
+local.properties
+.idea/
+*.iml
+
+# signing keys — never commit these
+*.jks
+*.keystore
